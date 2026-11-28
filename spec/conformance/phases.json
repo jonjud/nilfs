@@ -1,0 +1,23 @@
+{
+  "suite": "phases",
+  "cases": [
+    {
+      "name": "phase order, then 'order' value, then registration order; init runs once",
+      "fixedDelta": 0.25,
+      "systems": [
+        { "name": "a", "phase": "update", "order": 10 },
+        { "name": "b", "phase": "update", "order": 0 },
+        { "name": "c", "phase": "fixed", "order": 0 },
+        { "name": "d", "phase": "render", "order": 0 },
+        { "name": "e", "phase": "init", "order": 0 },
+        { "name": "f", "phase": "late", "order": 0 },
+        { "name": "g", "phase": "update", "order": 0 }
+      ],
+      "ticks": [0.25, 0.25],
+      "expectLog": [
+        ["e", "c", "b", "g", "a", "f", "d"],
+        ["c", "b", "g", "a", "f", "d"]
+      ]
+    }
+  ]
+}

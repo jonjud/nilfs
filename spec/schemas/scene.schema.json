@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/jonjud/nilfs/spec/schemas/scene.schema.json",
+  "title": "NILFS Scene",
+  "description": "Language-neutral scene file. Component names and shapes are defined by your game, not the engine.",
+  "type": "object",
+  "properties": {
+    "version": { "type": "integer", "default": 1 },
+    "entities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string", "description": "Optional handle so code can look the entity up." },
+          "components": {
+            "type": "object",
+            "additionalProperties": { "type": "object" }
+          }
+        },
+        "required": ["components"]
+      }
+    }
+  },
+  "required": ["entities"]
+}

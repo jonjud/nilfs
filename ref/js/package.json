@@ -1,0 +1,11 @@
+{
+  "name": "nilfs-js",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "NILFS reference implementation in JavaScript (zero dependencies, no build step)",
+  "scripts": {
+    "start": "node examples/hello.js",
+    "test": "node test/conformance.js"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,12 @@
+{
+  "suite": "timestep",
+  "cases": [
+    {
+      "name": "fixed steps accumulate, remainder carries over, frame time is clamped",
+      "fixedDelta": 0.25,
+      "maxFrame": 1.0,
+      "frames": [0.125, 0.25, 0.5, 2.0],
+      "expectFixedTicks": [0, 1, 2, 4]
+    }
+  ]
+}
