@@ -35,6 +35,13 @@ cd ref/python
 python run_conformance.py
 ```
 
+## ลองเล่นเลย
+
+```bash
+cd ref/js && npm run demo
+# เปิด http://localhost:8000/examples/dodge/   (เกมหลบบล็อก เขียนด้วย module เดียว)
+```
+
 ## หน้าตาของโค้ด
 
 ```js
@@ -72,13 +79,14 @@ ref/
 
 - [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) – ภาพรวม 10 นาที
 - [`docs/SPEC.md`](docs/SPEC.md) – สัญญากลาง (ภาษาอังกฤษ เพื่อให้ implementer ทุกชาติใช้)
+- [`docs/MODULES.md`](docs/MODULES.md) – module ที่มากับ v0.1 (input, render2d, movement) และเกมตัวอย่าง
 - [`docs/PORTING.md`](docs/PORTING.md) – port ไปภาษาอื่นอย่างไร
 - [`docs/CUSTOMIZING.md`](docs/CUSTOMIZING.md) – สตูดิโอปรับแต่งให้เป็นของตัวเอง
 - [`docs/ROADMAP.md`](docs/ROADMAP.md) – สิ่งที่ยังไม่ทำ และจุดที่ชวนมาช่วย
 
 ## สถานะ
 
-`v0.1` – scaffold ระยะเริ่มต้น: core (ECS, events, loop, modules, scenes) เสร็จและมีเทสต์ ส่วน render/physics/audio/input ตั้งใจเว้นไว้เป็น module (ดู roadmap)
+`v0.1` – scaffold ระยะเริ่มต้น: core (ECS, events, loop, modules, scenes) เสร็จและมีเทสต์ มี module `input`, `render2d`, `movement` และเกมตัวอย่าง Dodge ส่วน physics/audio ตั้งใจเว้นไว้เป็น module (ดู roadmap)
 
 ## License
 

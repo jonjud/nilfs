@@ -5,7 +5,8 @@
   "description": "NILFS reference implementation in JavaScript (zero dependencies, no build step)",
   "scripts": {
     "start": "node examples/hello.js",
-    "test": "node test/conformance.js"
+    "test": "node test/conformance.js && node test/modules.js",
+    "demo": "python3 -m http.server 8000"
   },
   "license": "MIT"
 }

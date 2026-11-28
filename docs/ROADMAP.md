@@ -1,9 +1,9 @@
 # Roadmap
 
-สถานะ: `v0.1` = core + spec + conformance + 2 reference cores
+สถานะ: `v0.1` = core + spec + conformance + 2 reference cores + input/render2d + เกมตัวอย่าง
 
 ## Module (ยังไม่มี)
-- [ ] `render2d` · [ ] `input` · [ ] `physics2d` · [ ] `audio` · [ ] `assets` · [ ] `tween`/`timer`
+- [x] `render2d` · [x] `input` · [x] `movement` · [ ] `physics2d` · [ ] `audio` · [ ] `assets` · [ ] `tween`/`timer`
 
 ## Spec / เครื่องมือ
 - [ ] เคส conformance: events, modules, scene loading
